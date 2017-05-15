@@ -27,6 +27,10 @@
 
 ## Konfiguraion
 
+### Wichtig für die Formulareinstellungen
+
+Es ist wichtig die HTML5 Validierung im Formular zu deaktiviert, da sonst immer erst die "Browserseitige Validierung" durchgeführt wird und danach erst die "Serverseitige". Die Validierung von Pflichtfeldern und Abhängigen Pflichtfelden verhält sich dann gleich.
+
 ### Der Grundsätzlich Aufbau des Formulars sieht wie folgt aus:
 
 ![](https://raw.githubusercontent.com/cliffparnitzky/FormDependentMandatoryField/docs/wiki/example%201/ConditionalForm%20-%20005.jpg)
