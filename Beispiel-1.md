@@ -25,7 +25,7 @@
 - cliffparnitzky/form-dependent-mandatory-field
 - terminal42/contao-conditionalformfields
 
-## Konfiguraion
+## Konfiguration
 
 ### Wichtig für die Formulareinstellungen
 
