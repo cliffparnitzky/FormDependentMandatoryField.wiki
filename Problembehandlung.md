@@ -6,7 +6,7 @@ Unter Umstände kann es aber notwendig sein, ein Widget explizit zu erlauben.
 
 Dann muss man den Widget Typ im Array `$GLOBALS['TL_FDMF']['INCLUDED_WIDGET_TYPES']` registrieren.
 
-z.B. $GLOBALS['TL_FDMF']['INCLUDED_WIDGET_TYPES'][] = 'myWidget';
+z.B. `$GLOBALS['TL_FDMF']['INCLUDED_WIDGET_TYPES'][] = 'myWidget';`
 
 # Ein Widget soll nicht konfigurierbatr sein (z.B. bei Installationsproblemen)
 
@@ -16,4 +16,4 @@ Unter Umständen soll dies aber nicht erlaubt werden bzw. muss umgangen werden, 
 
 Dann muss man den Widget Typ im Array `$GLOBALS['TL_FDMF']['EXCLUDED_WIDGET_TYPES']` registrieren.
 
-z.B. $GLOBALS['TL_FDMF']['EXCLUDED_WIDGET_TYPES'][] = 'myWidget';
+z.B. `$GLOBALS['TL_FDMF']['EXCLUDED_WIDGET_TYPES'][] = 'myWidget';`
